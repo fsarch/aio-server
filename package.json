@@ -21,10 +21,10 @@
   "dependencies": {
     "@fsarch/calendar-server": "^0.0.1",
     "@fsarch/dblight-server": "^0.0.2",
-    "@fsarch/frontier-api": "^0.1.2",
+    "@fsarch/frontier-api": "^0.1.3",
     "@fsarch/function-gateway": "^0.1.1",
     "@fsarch/function-node-worker": "^0.1.1",
-    "@fsarch/function-server": "^0.1.2",
+    "@fsarch/function-server": "^0.1.3",
     "@fsarch/image-editor-server": "^0.0.2",
     "@fsarch/image-server": "^0.2.2",
     "@fsarch/material-tracing-server": "^0.1.0",
@@ -32,20 +32,20 @@
     "@fsarch/printer-server": "^0.0.4",
     "@fsarch/product-server": "^0.0.8",
     "@fsarch/server": "^0.5.5",
-    "@nestjs/common": "^12.1.0",
-    "@nestjs/core": "^12.1.0",
-    "@nestjs/platform-express": "^12.1.0",
-    "@nestjs/platform-ws": "^12.2.0",
-    "js-yaml": "^5.4.2",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-express": "^12.7.6",
+    "@nestjs/platform-ws": "^12.7.6",
+    "js-yaml": "^5.6.1",
     "reflect-metadata": "^0.2.2",
-    "ws": "^8.22.0"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
-    "@nestjs/testing": "^12.1.0",
-    "@types/node": "^26.6.2",
-    "@vitest/coverage-v8": "^5.0.1",
+    "@biomejs/biome": "^2.6.12",
+    "@nestjs/testing": "^12.7.6",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   }
 }
