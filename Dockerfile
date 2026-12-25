@@ -5,7 +5,9 @@ FROM node:26.15.1-trixie-slim AS base
 
 ENV PORT=8080
 
-RUN corepack enable
+# Node >= 25 no longer ships corepack, so pnpm comes straight from npm
+# (same version the lockfile was created with).
+RUN npm install -g pnpm@12.30.1
 
 WORKDIR /usr/src/app
 
