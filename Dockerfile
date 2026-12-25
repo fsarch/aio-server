@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Base
-FROM node:24.20.0-trixie-slim AS base
+FROM node:26.15.1-trixie-slim AS base
 
 ENV PORT=8080
 
