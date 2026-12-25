@@ -10,7 +10,6 @@
     "moduleResolution": "NodeNext",
     "sourceMap": true,
     "outDir": "./dist",
-    "baseUrl": "./",
     "incremental": true,
     "skipLibCheck": true,
     "strictNullChecks": false,
@@ -20,7 +19,8 @@
     "noFallthroughCasesInSwitch": false,
     "isolatedModules": true,
     "rootDir": "./src",
-    "noEmit": false
+    "noEmit": false,
+    "types": ["node"]
   },
   "include": ["src/**/*.ts"]
 }
